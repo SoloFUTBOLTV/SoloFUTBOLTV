@@ -3,62 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SoloFUTBOL TV - Agenda Deportiva en Vivo</title>
+    <title>SoloFUTBOLTV - Agenda Deportiva</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Fuente limpia similar a la de referencia -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <nav class="sports-nav" aria-label="Navegación">
+        <ul class="sports-list">
+            <li><a href="#" class="active">Fútbol</a></li>
+            <li><a href="#matches-container">Agenda</a></li>
 
-    <!-- Barra superior: Logo e Idiomas -->
-    <header class="top-header">
-        <div class="container header-content">
-            <a href="#" class="logo">SoloFUTBOL TV</a>
-            <nav class="lang-selector">
-                <a href="#" class="active">Español</a>
-                <span>|</span>
-                <a href="#">English</a>
-                <span>|</span>
-                <a href="#">Português</a>
-                <span>|</span>
-                <a href="#">Français</a>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Barra de navegación por deportes -->
-    <nav class="sports-nav">
-        <div class="container">
-            <ul class="sports-list">
-            </ul>
-        </div>
+        </ul>
     </nav>
 
-    <!-- Contenido Principal -->
     <main class="main-content">
-        <div class="container">
-            <!-- Cabecera de Bienvenida -->
-            <section class="hero-section">
-                <h1>SoloFUTBOL TV</h1>
-                <p class="subtitle">
-                    SoloFUTBOL TV es la plataforma definitiva para seguir toda la agenda deportiva y tus partidos favoritos en vivo y gratis. ¡Disfruta de tu equipo ahora!
-                </p>
-                <h2>Mira SoloFUTBOl TV En Vivo Para Todos</h2>
-            </section>
+        <section class="hero-section">
+            <h1>SoloFUTBOLTV</h1>
+            <p class="subtitle">
+                SoloFUTBOLTV es la plataforma definitiva para seguir toda la agenda deportiva y tus partidos favoritos en vivo y gratis. ¡Disfruta de tu equipo ahora!
+            </p>
+            <a href="#matches-container" class="cta-link">Mira SoloFUTBOLTV En Vivo Para Todos</a>
+        </section>
 
-            <!-- Tabla de Agenda -->
-          <section class="schedule-box">
-    <div class="schedule-header">
-        Agenda - Jueves, 10 de Diciembre de 2026
-    </div>
-    <div id="matches-container" class="schedule-list"></div>
-</section>
-               
-                </div>
-            </section>
-        </div>
+        <section class="schedule-card">
+            <div class="schedule-banner" id="fecha-banner">Agenda del Día</div>
+            <div id="matches-container"></div>
+        </section>
     </main>
-    <script src="app.js"></script>
 
+    <script src="app.js"></script>
 </body>
 </html>
